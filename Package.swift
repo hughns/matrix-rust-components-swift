@@ -3,7 +3,7 @@
 import PackageDescription
 let checksum = "08bdf92d304912d4242cadb59253d46d8e560263cfd5a0f87707b1027fa7523d"
 let version = "26.12.08"
-let url = "https://github.com/element-hq/matrix-rust-components-swift/releases/download/\(version)/MatrixSDKFFI.xcframework.zip"
+let url = "https://github.com/hughns/matrix-rust-components-swift/releases/download/\(version)/MatrixSDKFFI.xcframework.zip"
 let package = Package(
     name: "MatrixRustSDK",
     platforms: [
